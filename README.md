@@ -47,7 +47,12 @@ cd Backend
 npm install
 ```
 
-Create `.env` file in Backend directory:
+Create `.env` file in Backend directory (copy from .env.example):
+```bash
+cp Backend/.env.example Backend/.env
+```
+
+Then update the values:
 ```env
 PORT=5000
 MONGO_URI=mongodb://127.0.0.1:27017/ecommerce
