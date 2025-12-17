@@ -1,0 +1,31 @@
+{
+  "name": "shopease-ecommerce",
+  "version": "1.0.0",
+  "description": "A modern full-stack e-commerce web application",
+  "main": "Backend/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd Backend && npm run dev",
+    "client": "cd website && npm run dev",
+    "build": "cd website && npm run build",
+    "start": "cd Backend && npm start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pranavshankar1221/E-commerce-website.git"
+  },
+  "keywords": [
+    "ecommerce",
+    "react",
+    "nodejs",
+    "mongodb",
+    "express",
+    "jwt",
+    "shopping-cart"
+  ],
+  "author": "Pranav Shankar",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
